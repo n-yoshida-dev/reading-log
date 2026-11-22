@@ -8,16 +8,16 @@ edition: ""
 publisher: "KADOKAWA"
 published_at: 2024-02-15
 page_count: 256
-status: reading
+status: paused
 progress: 48
 reading_order: 2
 priority_contribution: 5
-priority_urgency: 3
+priority_urgency: 2
 priority_delay_cost: 2
 priority_actionability: 5
 priority_efficiency: 5
-priority_score: 78
-priority_scored_at: 2026-11-15
+priority_score: 73
+priority_scored_at: 2026-11-22
 purchased_at:
 started_at: 2026-09-02
 finished_at:

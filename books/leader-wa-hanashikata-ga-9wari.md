@@ -12,12 +12,12 @@ status: unread
 progress: 0
 reading_order: 14
 priority_contribution: 3
-priority_urgency: 2
+priority_urgency: 1
 priority_delay_cost: 2
 priority_actionability: 4
 priority_efficiency: 4
-priority_score: 56
-priority_scored_at: 2026-11-15
+priority_score: 51
+priority_scored_at: 2026-11-22
 purchased_at:
 started_at:
 finished_at:
