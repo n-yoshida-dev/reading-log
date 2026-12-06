@@ -17,7 +17,7 @@ priority_delay_cost: 1
 priority_actionability: 3
 priority_efficiency: 4
 priority_score: 33
-priority_scored_at: 2026-11-29
+priority_scored_at: 2026-12-06
 purchased_at:
 started_at:
 finished_at:
