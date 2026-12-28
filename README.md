@@ -2,7 +2,7 @@
 
 読書記録を「残す」だけで終わらせず、**次に読む本と、読後にやることまでつなげる**ための個人用システムです。
 
-**[GitHub Pages で本棚を見る →](https://n-yoshida-dev.github.io/reading-log/)**
+**[GitHub Pages で本棚を見る →](https://reading-log.n-yoshida.dev/)**
 
 ![reading-log の仕組み](assets/images/reading-log-overview.svg)
 
@@ -25,7 +25,7 @@
 | 大量登録・構造変更 | Claude Code |
 | 共通ルール | [`AI_RULES.md`](AI_RULES.md) |
 | 週次レビュー | [`reviews/latest.md`](reviews/latest.md) |
-| 閲覧 | [GitHub Pages](https://n-yoshida-dev.github.io/reading-log/) |
+| 閲覧 | [GitHub Pages](https://reading-log.n-yoshida.dev/) |
 
 ```text
 reading-log/

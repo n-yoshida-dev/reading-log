@@ -2,8 +2,8 @@ title: Reading Log
 description: 本・進捗・感想・アクションをつなぐ個人読書ログ
 lang: ja
 timezone: Asia/Tokyo
-url: https://n-yoshida-dev.github.io
-baseurl: /reading-log
+url: https://reading-log.n-yoshida.dev
+baseurl: ""
 repository: n-yoshida-dev/reading-log
 markdown: kramdown
 permalink: pretty
